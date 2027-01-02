@@ -7,7 +7,7 @@
 | الملف | إيه هو |
 | --- | --- |
 | `dist.zip` | ناتج البناء الجاهز للنشر — ده اللي GitHub Pages بيفكّه وينشره |
-| `source-studio.zip` | السورس الكامل (apps + packages + scripts) عند نفس الكوميت |
+| `apps/` و`packages/` و`scripts/` | السورس الكامل (نفس اللي dist.zip مبني منه) |
 | `.github/workflows/pages.yml` | بيفك dist.zip وينشر على Pages |
 
 اللينك الحي: https://sofianamr92.github.io/sofian-quran/

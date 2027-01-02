@@ -1,0 +1,21 @@
+/*
+ * Sofian Quran studio identity.
+ * Dark emerald ground, gold ink. Deliberately separate from the Balance OS
+ * design system: this product has its own look.
+ */
+:root {
+    --sq-night: #07110f;
+    --sq-panel: #0a1815;
+    --sq-panel-2: #071310;
+    --sq-ink: #f6f1e6;
+    --sq-muted: #c8d4cf;
+    --sq-muted-2: #a7b9b2;
+    --sq-gold: #d4af37;
+    --sq-gold-soft: #f3d77d;
+    --sq-gold-deep: #b88a24;
+    --sq-emerald: #16493e;
+    --sq-hairline: rgba(212, 175, 55, 0.18);
+
+    --sq-font-ui: 'Cairo', ui-sans-serif, system-ui, sans-serif;
+    --sq-font-quran: 'Amiri', serif;
+}

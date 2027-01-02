@@ -1,0 +1,16 @@
+{
+  "name": "sofian-quran",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sofian Quran — studio for making Quran reels in the browser",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "clean": "turbo run clean && rm -rf node_modules"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  }
+}

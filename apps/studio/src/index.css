@@ -1,0 +1,125 @@
+@font-face {
+    font-family: 'Reem Kufi';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('./fonts/reem-kufi.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Noto Naskh Arabic';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('./fonts/noto-naskh.woff2') format('woff2');
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        color-scheme: dark;
+    }
+
+    body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--sq-night);
+        color: var(--sq-ink);
+        font-family: var(--sq-font-ui);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+        background: var(--sq-night);
+    }
+    ::-webkit-scrollbar-thumb {
+        background: #22473d;
+        border-radius: 99px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: var(--sq-gold);
+    }
+
+    select,
+    input[type='text'] {
+        color-scheme: dark;
+    }
+}
+
+@layer components {
+    .panel-section {
+        background: var(--sq-panel);
+        border: 1px solid var(--sq-hairline);
+        border-radius: 18px;
+        padding: 14px;
+    }
+
+    .reel-canvas-wrap {
+        aspect-ratio: 9 / 16;
+        width: 100%;
+        max-width: 390px;
+        border-radius: 24px;
+        overflow: hidden;
+        box-shadow: 0 28px 80px rgba(0, 0, 0, 0.78);
+        border: 1px solid rgba(212, 175, 55, 0.25);
+    }
+
+    .reel-canvas-wrap--wide {
+        aspect-ratio: 16 / 9;
+        max-width: 620px;
+    }
+
+    .reel-canvas-wrap--square {
+        aspect-ratio: 1 / 1;
+        max-width: 420px;
+    }
+
+    .field-label {
+        display: block;
+        font-size: 11px;
+        color: var(--sq-muted);
+        margin-bottom: 4px;
+    }
+
+    .text-input {
+        width: 100%;
+        padding: 8px 12px;
+        border-radius: 12px;
+        background: var(--sq-panel-2);
+        border: 1px solid rgba(212, 175, 55, 0.25);
+        font-size: 12px;
+        color: #fff;
+        outline: none;
+    }
+
+    .text-input:focus {
+        border-color: var(--sq-gold);
+    }
+
+    .select-input {
+        width: 100%;
+        padding: 8px 10px;
+        border-radius: 12px;
+        background: var(--sq-panel-2);
+        border: 1px solid rgba(212, 175, 55, 0.25);
+        font-size: 12px;
+        color: #fff;
+        outline: none;
+    }
+}
+
+/* The control panel shows one tab at a time. */
+[data-active='content'] .panel-section[data-tab]:not([data-tab='content']),
+[data-active='shape'] .panel-section[data-tab]:not([data-tab='shape']),
+[data-active='motion'] .panel-section[data-tab]:not([data-tab='motion']),
+[data-active='audio'] .panel-section[data-tab]:not([data-tab='audio']),
+[data-active='export'] .panel-section[data-tab]:not([data-tab='export']) {
+    display: none;
+}
